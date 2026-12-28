@@ -100,6 +100,15 @@
               and baseline financial modeling frameworks.
             </li>
           </ul>
+          <p class="entry-action">
+            <button
+              type="button"
+              class="btn btn-ghost btn-sm"
+              data-modal-open="hyperscale-model-modal"
+            >
+              Project Hyperscale M&amp;A Model
+            </button>
+          </p>
         </article>
 
         <article class="entry reveal">
@@ -526,6 +535,417 @@ plt.<span class="fn">show</span>()</code></pre>
             <a href="pnw-credit-memo.html">Read the credit memo</a>.
           </p>
 
+        </div>
+      </div>
+    </dialog>
+
+    <dialog
+      id="hyperscale-model-modal"
+      class="project-modal"
+      aria-labelledby="hyperscale-modal-title"
+    >
+      <div class="modal-shell">
+        <header class="modal-header">
+          <div>
+            <p class="section-label">Excel model · Spring 2026</p>
+            <h2 id="hyperscale-modal-title">
+              Project Hyperscale — M&amp;A Model
+            </h2>
+            <p class="modal-subtitle">
+              Project Hyperscale, a worked M&amp;A model covering offer pricing,
+              sources and uses, accretion/dilution, purchase accounting, and a pro
+              forma balance sheet.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="modal-close"
+            data-modal-close
+            aria-label="Close Excel model modal"
+          >
+            ×
+          </button>
+        </header>
+
+        <div class="modal-body notebook">
+          <div class="notebook-chrome" aria-hidden="true">
+            <span></span><span></span><span></span>
+            <p>Project_Hyperscale_M&amp;A_Model.xlsx</p>
+          </div>
+
+          <div class="nb-cell nb-markdown">
+            <p class="nb-prompt" aria-hidden="true"></p>
+            <div class="nb-content">
+              <h3>From the working workbook</h3>
+              <p>
+                Three-sheet accretion/dilution and purchase-price allocation model.
+                New debt is funded at 5%, the tax rate is 21%, and consideration is
+                split 50% buyer stock and 50% new debt. Sources equal uses, and the
+                pro forma balance sheet balances.
+              </p>
+            </div>
+          </div>
+
+          <section class="sheet-block" aria-labelledby="sheet-assumptions">
+            <p class="sheet-tab" id="sheet-assumptions">Assumptions</p>
+
+            <h3 class="sheet-heading">Transaction assumptions</h3>
+            <div class="nb-table-wrap">
+              <table class="nb-table xl-table xl-kv">
+                <tbody>
+                  <tr>
+                    <th>Target standalone share price</th>
+                    <td>$294.00</td>
+                  </tr>
+                  <tr>
+                    <th>Target diluted shares outstanding</th>
+                    <td>315,000,000</td>
+                  </tr>
+                  <tr>
+                    <th>Acquisition premium</th>
+                    <td>25.0%</td>
+                  </tr>
+                  <tr>
+                    <th>Target net debt</th>
+                    <td>$8,000,000,000</td>
+                  </tr>
+                  <tr>
+                    <th>Buyer standalone share price</th>
+                    <td>$420.00</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 class="sheet-heading">Transaction parameters</h3>
+            <div class="nb-table-wrap">
+              <table class="nb-table xl-table xl-kv">
+                <tbody>
+                  <tr>
+                    <th>Calculated offer price</th>
+                    <td>$367.50</td>
+                  </tr>
+                  <tr>
+                    <th>Total equity value</th>
+                    <td>$115,762,500,000</td>
+                  </tr>
+                  <tr>
+                    <th>Enterprise value</th>
+                    <td>$123,762,500,000</td>
+                  </tr>
+                  <tr>
+                    <th>New shares issued to target</th>
+                    <td>147,336,310</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 class="sheet-heading">Sources &amp; uses of funds</h3>
+            <div class="nb-table-wrap">
+              <table class="nb-table xl-table">
+                <thead>
+                  <tr>
+                    <th>Sources of funds</th>
+                    <th></th>
+                    <th>Uses of funds</th>
+                    <th></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>New buyer stock issued</th>
+                    <td>$61,881,250,000</td>
+                    <th>Purchase of target equity value</th>
+                    <td>$115,762,500,000</td>
+                  </tr>
+                  <tr>
+                    <th>New debt raised</th>
+                    <td>$61,881,250,000</td>
+                    <th>Refinance target net debt</th>
+                    <td>$8,000,000,000</td>
+                  </tr>
+                  <tr>
+                    <th>Total sources</th>
+                    <td>$123,762,500,000</td>
+                    <th>Total uses</th>
+                    <td>$123,762,500,000</td>
+                  </tr>
+                  <tr>
+                    <th>Balance check</th>
+                    <td>$0</td>
+                    <td></td>
+                    <td></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 class="sheet-heading">Pro forma earnings analysis</h3>
+            <div class="nb-table-wrap">
+              <table class="nb-table xl-table">
+                <thead>
+                  <tr>
+                    <th>Line item</th>
+                    <th>Buyer</th>
+                    <th>Target</th>
+                    <th>Pro forma</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>Standalone net income</th>
+                    <td>$22,000,000,000</td>
+                    <td>$2,400,000,000</td>
+                    <td>$24,400,000,000</td>
+                  </tr>
+                  <tr>
+                    <th>Standalone shares outstanding</th>
+                    <td>7,430,000,000</td>
+                    <td>315,000,000</td>
+                    <td>7,577,336,310</td>
+                  </tr>
+                  <tr>
+                    <th>Standalone EPS</th>
+                    <td>$2.96</td>
+                    <td>$7.62</td>
+                    <td></td>
+                  </tr>
+                  <tr>
+                    <th>Less: pre-tax interest expense</th>
+                    <td></td>
+                    <td></td>
+                    <td>($3,094,062,500)</td>
+                  </tr>
+                  <tr>
+                    <th>Add: tax shield on interest</th>
+                    <td></td>
+                    <td></td>
+                    <td>$649,753,125</td>
+                  </tr>
+                  <tr>
+                    <th>Pro forma net income (adjusted)</th>
+                    <td></td>
+                    <td></td>
+                    <td>$21,955,690,625</td>
+                  </tr>
+                  <tr>
+                    <th>Pro forma EPS</th>
+                    <td></td>
+                    <td></td>
+                    <td>$2.90</td>
+                  </tr>
+                  <tr>
+                    <th>$ accretion / (dilution)</th>
+                    <td></td>
+                    <td></td>
+                    <td>($0.06)</td>
+                  </tr>
+                  <tr>
+                    <th>% accretion / (dilution)</th>
+                    <td></td>
+                    <td></td>
+                    <td>(2.1%)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="sheet-block" aria-labelledby="sheet-ppa">
+            <p class="sheet-tab" id="sheet-ppa">PPA_Schedule</p>
+
+            <h3 class="sheet-heading">Target baseline inputs</h3>
+            <div class="nb-table-wrap">
+              <table class="nb-table xl-table xl-kv">
+                <tbody>
+                  <tr>
+                    <th>Target book value of equity</th>
+                    <td>$50,000,000,000</td>
+                  </tr>
+                  <tr>
+                    <th>Identifiable intangible asset write-up</th>
+                    <td>$15,000,000,000</td>
+                  </tr>
+                  <tr>
+                    <th>Corporate tax rate</th>
+                    <td>21%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 class="sheet-heading">Goodwill plug calculation</h3>
+            <div class="nb-table-wrap">
+              <table class="nb-table xl-table xl-kv">
+                <tbody>
+                  <tr>
+                    <th>Total equity purchase price</th>
+                    <td>$115,762,500,000</td>
+                  </tr>
+                  <tr>
+                    <th>Less: target book value of equity</th>
+                    <td>($50,000,000,000)</td>
+                  </tr>
+                  <tr>
+                    <th>Excess purchase price over book value</th>
+                    <td>$65,762,500,000</td>
+                  </tr>
+                  <tr>
+                    <th>Less: intangible asset write-up</th>
+                    <td>($15,000,000,000)</td>
+                  </tr>
+                  <tr>
+                    <th>Plus: deferred tax liability created</th>
+                    <td>$3,150,000,000</td>
+                  </tr>
+                  <tr>
+                    <th>Final calculated goodwill</th>
+                    <td>$53,912,500,000</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="sheet-block" aria-labelledby="sheet-bs">
+            <p class="sheet-tab" id="sheet-bs">Pro_Forma_BS</p>
+
+            <h3 class="sheet-heading">Pro forma balance sheet</h3>
+            <div class="nb-table-wrap">
+              <table class="nb-table xl-table xl-table-wide">
+                <thead>
+                  <tr>
+                    <th>Line item</th>
+                    <th>Buyer standalone</th>
+                    <th>Target standalone</th>
+                    <th>Adjustments</th>
+                    <th>Pro forma combined</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="xl-section">
+                    <th colspan="5">Assets</th>
+                  </tr>
+                  <tr>
+                    <th>Cash &amp; cash equivalents</th>
+                    <td>$6,000,000,000</td>
+                    <td>$1,500,000,000</td>
+                    <td>$0</td>
+                    <td>$7,500,000,000</td>
+                  </tr>
+                  <tr>
+                    <th>Other current assets</th>
+                    <td>$22,000,000,000</td>
+                    <td>$6,500,000,000</td>
+                    <td>$0</td>
+                    <td>$28,500,000,000</td>
+                  </tr>
+                  <tr>
+                    <th>Property, plant and equipment</th>
+                    <td>$85,000,000,000</td>
+                    <td>$48,500,000,000</td>
+                    <td>$0</td>
+                    <td>$133,500,000,000</td>
+                  </tr>
+                  <tr>
+                    <th>Identifiable intangible assets</th>
+                    <td>$0</td>
+                    <td>$0</td>
+                    <td>$15,000,000,000</td>
+                    <td>$15,000,000,000</td>
+                  </tr>
+                  <tr>
+                    <th>Goodwill</th>
+                    <td>$15,000,000,000</td>
+                    <td>$0</td>
+                    <td>$53,912,500,000</td>
+                    <td>$68,912,500,000</td>
+                  </tr>
+                  <tr class="xl-total">
+                    <th>Total assets</th>
+                    <td>$128,000,000,000</td>
+                    <td>$56,500,000,000</td>
+                    <td>$68,912,500,000</td>
+                    <td>$253,412,500,000</td>
+                  </tr>
+                  <tr class="xl-section">
+                    <th colspan="5">Liabilities &amp; shareholders' equity</th>
+                  </tr>
+                  <tr>
+                    <th>Current liabilities</th>
+                    <td>$18,000,000,000</td>
+                    <td>$5,000,000,000</td>
+                    <td>$0</td>
+                    <td>$23,000,000,000</td>
+                  </tr>
+                  <tr>
+                    <th>Long-term debt</th>
+                    <td>$30,000,000,000</td>
+                    <td>$1,500,000,000</td>
+                    <td>$53,881,250,000</td>
+                    <td>$85,381,250,000</td>
+                  </tr>
+                  <tr>
+                    <th>Deferred tax liabilities</th>
+                    <td>$0</td>
+                    <td>$0</td>
+                    <td>$3,150,000,000</td>
+                    <td>$3,150,000,000</td>
+                  </tr>
+                  <tr class="xl-total">
+                    <th>Total liabilities</th>
+                    <td>$48,000,000,000</td>
+                    <td>$6,500,000,000</td>
+                    <td>$57,031,250,000</td>
+                    <td>$111,531,250,000</td>
+                  </tr>
+                  <tr>
+                    <th>Common stock &amp; paid-in capital</th>
+                    <td>$45,000,000,000</td>
+                    <td>$20,000,000,000</td>
+                    <td>$41,881,250,000</td>
+                    <td>$106,881,250,000</td>
+                  </tr>
+                  <tr>
+                    <th>Retained earnings</th>
+                    <td>$35,000,000,000</td>
+                    <td>$30,000,000,000</td>
+                    <td>($30,000,000,000)</td>
+                    <td>$35,000,000,000</td>
+                  </tr>
+                  <tr class="xl-total">
+                    <th>Total shareholders' equity</th>
+                    <td>$80,000,000,000</td>
+                    <td>$50,000,000,000</td>
+                    <td>$11,881,250,000</td>
+                    <td>$141,881,250,000</td>
+                  </tr>
+                  <tr class="xl-total">
+                    <th>Total liabilities &amp; equity</th>
+                    <td>$128,000,000,000</td>
+                    <td>$56,500,000,000</td>
+                    <td>$68,912,500,000</td>
+                    <td>$253,412,500,000</td>
+                  </tr>
+                  <tr>
+                    <th>Balance sheet check</th>
+                    <td></td>
+                    <td></td>
+                    <td>$0</td>
+                    <td>$0</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <p class="nb-footnote">
+            At the modeled 25% premium and 50/50 stock-and-debt mix, the deal is
+            2.1% dilutive to buyer EPS. Source workbook:
+            <a href="assets/Project_Hyperscale_M%26A_Model.xlsx">Project_Hyperscale_M&amp;A_Model.xlsx</a>
+            — figures shown as calculated in Excel.
+          </p>
         </div>
       </div>
     </dialog>
