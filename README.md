@@ -22,12 +22,17 @@ Then visit `http://localhost:8080`.
 
 The custom domain is `aathira-personal.com`, with `CNAME` in the repo. Relative asset paths are used so the site works at a project path or at a custom domain root.
 
+## Credit memo
+
+The PNW credit study memo is published as HTML at `pnw-credit-memo.html` and linked from the Macro Regional Credit Study project.
+
 ## Kept private by design
 
 - **Resume PDF** is not stored in this repository and is not offered for public download.
+- **Credit memo PDF** (`Aathira_Maret_PNW_Credit_Memo.pdf`) stays private and is not stored in this repository or offered for download. The public write-up is the HTML page.
 - **Contact details** (email, phone, street address) are not published on the site.
 - The Contact section shows “Coming soon” with the planned public features.
-- Share the resume or contact details only case by case, outside GitHub and the public site.
+- Share the resume, memo PDF, or contact details only case by case, outside GitHub and the public site.
 
 ## Future Features
 
