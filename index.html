@@ -116,6 +116,7 @@
             </li>
           </ul>
           <p class="entry-action">
+            <a class="btn btn-ghost btn-sm" href="pnw-credit-memo.html">Read credit memo</a>
             <button
               type="button"
               class="btn btn-ghost btn-sm"
@@ -458,7 +459,7 @@ df_output = pd.<span class="fn">DataFrame</span>(results)</code></pre>
                       <tr>
                         <th>1</th>
                         <td>NKE</td>
-                        <td>999.00</td>
+                        <td>N/M*</td>
                         <td>3470.0</td>
                         <td>2.28</td>
                         <td><span class="badge badge-grey">Grey Zone</span></td>
@@ -518,9 +519,11 @@ plt.<span class="fn">show</span>()</code></pre>
           </div>
 
           <p class="nb-footnote">
-            Source notebook:
+            *N/M = Not meaningful; yfinance reported zero/missing standalone interest
+            expense for the period. Source notebook:
             <a href="assets/credit-paw-evaluation.ipynb">credit-paw-evaluation.ipynb</a>
             — code and outputs shown as executed in Jupyter Lab.
+            <a href="pnw-credit-memo.html">Read the credit memo</a>.
           </p>
 
         </div>

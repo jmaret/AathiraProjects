@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PNW Credit Memo — Aathira J Maret</title>
+    <meta
+      name="description"
+      content="Fundamental credit screening of US Pacific Northwest large-cap anchors MSFT, NKE, INTC, and BA by Aathira J Maret."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="wordmark" href="index.html">Aathira J Maret</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html#education">Education</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#leadership">Leadership</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top" class="memo-page">
+      <p class="memo-back reveal">
+        <a href="index.html#projects">Back to selected work</a>
+      </p>
+
+      <header class="memo-hero reveal">
+        <p class="section-label">Credit memorandum · Summer 2026</p>
+        <h1>Fundamental Credit Screening — US Pacific Northwest Large-Cap Anchors</h1>
+        <p class="memo-subject">MSFT, NKE, INTC, BA</p>
+        <dl class="memo-meta">
+          <div>
+            <dt>To</dt>
+            <dd>Portfolio Management / Credit Review</dd>
+          </div>
+          <div>
+            <dt>From</dt>
+            <dd>Aathira J. Maret — NYU Economics (May 2027) | CFA Level I Candidate</dd>
+          </div>
+          <div>
+            <dt>Date</dt>
+            <dd>Summer 2026</dd>
+          </div>
+        </dl>
+      </header>
+
+      <section class="memo-block reveal" aria-labelledby="summary-heading">
+        <h2 id="summary-heading">Executive summary</h2>
+        <p>
+          Using an automated Python (pandas, yfinance, matplotlib) credit screening
+          model, I evaluated four major Pacific Northwest corporate issuers across
+          solvency, leverage, and interest coverage. Based on the standard Altman
+          Z-Score framework (&gt;2.99 Safe | 1.81–2.99 Grey Zone | &lt;1.81 Distress),
+          MSFT and NKE fall in the Grey Zone with strong balance-sheet buffers, while
+          INTC and BA register in the Distress / High Risk tier due to elevated net
+          debt and thin operating coverage.
+        </p>
+      </section>
+
+      <section class="memo-block reveal" aria-labelledby="table-heading">
+        <h2 id="table-heading">Credit screening summary</h2>
+        <div class="memo-table-wrap">
+          <table class="memo-table">
+            <thead>
+              <tr>
+                <th>Ticker</th>
+                <th>Company (HQ)</th>
+                <th>Interest coverage (EBIT/Int.)</th>
+                <th>Net debt ($M)</th>
+                <th>Altman Z-Score</th>
+                <th>Credit profile</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>MSFT</th>
+                <td>Microsoft Corp. (Redmond, WA)</td>
+                <td>55.39x</td>
+                <td>$35,891.0</td>
+                <td>2.68</td>
+                <td><span class="badge badge-grey">Grey Zone</span></td>
+              </tr>
+              <tr>
+                <th>NKE</th>
+                <td>Nike Inc. (Beaverton, OR)</td>
+                <td>N/M*</td>
+                <td>$3,470.0</td>
+                <td>2.28</td>
+                <td><span class="badge badge-grey">Grey Zone</span></td>
+              </tr>
+              <tr>
+                <th>INTC</th>
+                <td>Intel Corp. (Hillsboro, OR)</td>
+                <td>2.43x</td>
+                <td>$32,320.0</td>
+                <td>1.60</td>
+                <td><span class="badge badge-distress">Distress / High Risk</span></td>
+              </tr>
+              <tr>
+                <th>BA</th>
+                <td>Boeing Co. (Puget Sound, WA)</td>
+                <td>1.95x</td>
+                <td>$43,512.0</td>
+                <td>0.95</td>
+                <td><span class="badge badge-distress">Distress / High Risk</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="memo-footnote">
+          *N/M = Not meaningful; yfinance reported zero/missing standalone interest
+          expense for the period (flagged in script to avoid zero-division error).
+        </p>
+      </section>
+
+      <section class="memo-block reveal" aria-labelledby="chart-heading">
+        <h2 id="chart-heading">Credit risk profile chart</h2>
+        <figure class="memo-chart">
+          <img
+            src="assets/pnw-altman-z.png"
+            alt="Bar chart of Altman Z-Scores for MSFT, NKE, INTC, and BA"
+            width="800"
+            height="400"
+          />
+          <figcaption>
+            Pacific Northwest Corporate Credit Risk Profile (Altman Z-Score).
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="memo-block reveal" aria-labelledby="takeaways-heading">
+        <h2 id="takeaways-heading">Key credit takeaways</h2>
+        <ul class="memo-takeaways">
+          <li>
+            <strong>MSFT (Strongest Cushion):</strong> Although the raw Z-Score lands
+            in the upper Grey Zone (2.68), 55.39x interest coverage confirms
+            negligible near-term default risk and high debt-service capacity.
+          </li>
+          <li>
+            <strong>NKE (Low Leverage):</strong> Maintains the lowest net debt load in
+            the cohort ($3.47B), keeping credit risk well contained despite a 2.28
+            Z-Score.
+          </li>
+          <li>
+            <strong>INTC &amp; BA (Watchlist Credits):</strong> Both fall below the
+            1.81 distress threshold with tight interest coverage (2.43x and 1.95x,
+            respectively) alongside heavy net debt burdens ($32.3B and $43.5B). For
+            income-oriented or conservative client portfolios, these warrant tighter
+            position sizing or spread monitoring compared to MSFT and NKE.
+          </li>
+        </ul>
+      </section>
+
+      <section class="memo-block reveal" aria-labelledby="method-heading">
+        <h2 id="method-heading">Methodology note</h2>
+        <p>
+          Computed from automated balance sheet and income statement pulls via
+          yfinance (<code>credit-paw-evaluation.ipynb</code>). Altman Z-Score formula:
+        </p>
+        <p class="memo-formula" aria-label="Altman Z-Score formula">
+          Z = 1.2(WC / TA) + 1.4(RE / TA) + 3.3(EBIT / TA) + 0.6(Equity / TL) +
+          0.999(Sales / TA)
+        </p>
+        <p class="memo-footnote">
+          WC = Working Capital, TA = Total Assets, RE = Retained Earnings, TL = Total
+          Liabilities.
+        </p>
+        <p class="entry-action">
+          <a class="btn btn-ghost btn-sm" href="index.html#projects">Return to projects</a>
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Aathira J Maret</p>
+      <a href="index.html#projects">Selected work</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
