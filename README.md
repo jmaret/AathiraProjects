@@ -26,7 +26,8 @@ The custom domain is `aathira-personal.com`, with `CNAME` in the repo. Relative 
 
 - **Resume PDF** is not stored in this repository and is not offered for public download.
 - **Contact details** (email, phone, street address) are not published on the site.
-- Share either of those only case by case, outside GitHub and the public site.
+- The Contact section tells visitors that a public contact option is still being built.
+- Share the resume or contact details only case by case, outside GitHub and the public site.
 
 ## Still empty by design
 
