@@ -26,13 +26,18 @@ The custom domain is `aathira-personal.com`, with `CNAME` in the repo. Relative 
 
 The PNW credit study memo is published as HTML at `pnw-credit-memo.html` and linked from the Macro Regional Credit Study project.
 
+## M&A model
+
+Project Hyperscale is shown from the M&A Financial Modeling project as an Excel model viewer. The workbook is stored at `assets/Project_Hyperscale_M&A_Model.xlsx`.
+
 ## Kept private by design
 
 - **Resume PDF** is not stored in this repository and is not offered for public download.
 - **Credit memo PDF** (`Aathira_Maret_PNW_Credit_Memo.pdf`) stays private and is not stored in this repository or offered for download. The public write-up is the HTML page.
+- **M&A model PDF** (`Project_Hyperscale_M&A_Model.pdf`) stays private and is not stored in this repository or offered for download. The public example is the Excel workbook and the on-site model viewer.
 - **Contact details** (email, phone, street address) are not published on the site.
 - The Contact section shows “Coming soon” with the planned public features.
-- Share the resume, memo PDF, or contact details only case by case, outside GitHub and the public site.
+- Share the resume, memo PDF, M&A model PDF, or contact details only case by case, outside GitHub and the public site.
 
 ## Future Features
 

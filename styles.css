@@ -687,6 +687,75 @@ main {
   color: var(--ink-soft);
 }
 
+.sheet-block {
+  margin: 0 0 1.35rem;
+  padding: 0.9rem 0.95rem 1rem;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.sheet-tab {
+  display: inline-block;
+  margin: 0 0 0.85rem;
+  padding: 0.2rem 0.55rem;
+  border: 1px solid var(--line);
+  background: #ece8e1;
+  color: var(--ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.75rem;
+}
+
+.sheet-heading {
+  margin: 1rem 0 0.45rem;
+  font-family: var(--display);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.sheet-block .sheet-heading:first-of-type {
+  margin-top: 0;
+}
+
+.xl-table th,
+.xl-table td {
+  white-space: nowrap;
+}
+
+.xl-table.xl-kv {
+  width: 100%;
+}
+
+.xl-table.xl-kv tbody th {
+  white-space: normal;
+  padding-right: 0.85rem;
+}
+
+.xl-table tbody th {
+  font-family: Figtree, sans-serif;
+  font-weight: 500;
+}
+
+.xl-table thead th:first-child,
+.xl-table tbody th {
+  text-align: left;
+}
+
+.xl-section th {
+  padding-top: 0.8rem;
+  color: var(--muted);
+  font-family: Figtree, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.xl-total th,
+.xl-total td {
+  font-weight: 600;
+  color: var(--ink);
+}
+
 .badge {
   display: inline-block;
   padding: 0.15rem 0.45rem;
