@@ -231,6 +231,39 @@ main {
   border-top: 1px solid var(--line);
 }
 
+.entry-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.entry-heading h3 {
+  min-width: 0;
+}
+
+.entry-mark {
+  display: block;
+  width: 1.35rem;
+  height: 1.35rem;
+  margin-top: 0.28rem;
+  object-fit: contain;
+  flex: 0 0 auto;
+  opacity: 0.72;
+}
+
+.entry-mark-word {
+  width: auto;
+  height: 0.92rem;
+  max-width: 3.6rem;
+  margin-top: 0.46rem;
+}
+
+.entry-mark-zara {
+  height: 0.82rem;
+  max-width: 2.7rem;
+  margin-top: 0.5rem;
+}
+
 .entry-meta h3 {
   margin: 0;
   font-family: var(--display);
@@ -284,6 +317,19 @@ main {
   margin: 0;
   color: var(--ink-soft);
   font-size: 0.98rem;
+}
+
+.affiliation-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+}
+
+.affiliation-line .entry-mark {
+  width: 1.4rem;
+  height: 1.4rem;
+  margin-top: 0.08rem;
+  opacity: 0.86;
 }
 
 .contact .contact-note {
