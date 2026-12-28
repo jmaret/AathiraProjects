@@ -1,2 +1,5 @@
 .preview/
 .DS_Store
+*.pdf
+*Resume*
+*resume*

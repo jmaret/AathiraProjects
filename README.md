@@ -1,6 +1,6 @@
 # Aathira J Maret — Personal Site
 
-One-page static site reflecting Aathira’s resume. Hosted on GitHub Pages and redeployed on every push to `main`.
+One-page static site reflecting Aathira’s public professional profile. Hosted on GitHub Pages and redeployed on every push to `main`.
 
 ## Local preview
 
@@ -16,14 +16,18 @@ Then visit `http://localhost:8080`.
 
 1. In the GitHub repo: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 2. Push to `main` (or run the **Deploy GitHub Pages** workflow manually).
-3. Site URL (until a custom domain is attached): `https://jmaret.github.io/AathiraProjects/`.
+3. Site URL: `https://aathira-personal.com/` (GitHub Pages project URL: `https://jmaret.github.io/AathiraProjects/`).
 
 ## Custom domain
 
-Connect the domain in GitHub Pages settings (DNS + optional `CNAME` in the repo). Relative asset paths are used so the site works at a project path or at a custom domain root.
+The custom domain is `aathira-personal.com`, with `CNAME` in the repo. Relative asset paths are used so the site works at a project path or at a custom domain root.
+
+## Kept private by design
+
+- **Resume PDF** is not stored in this repository and is not offered for public download.
+- **Contact details** (email, phone, street address) are not published on the site.
+- Share either of those only case by case, outside GitHub and the public site.
 
 ## Still empty by design
 
-- **Contact** fields (email, phone, location) are present but blank.
-- **Resume PDF** link points to `assets/Aathira_J_Maret_Resume.pdf`; add the file there when ready.
 - **Photo** can be added later in the hero without restructuring the page.
